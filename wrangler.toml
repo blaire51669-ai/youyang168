@@ -7,4 +7,4 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "youyang168-db"
-database_id = "cc672585-6e72-4ccb-84ff-2d83b30c9658"
+database_id = "690d068c-24de-48a3-9c7f-1ecc78d08898"
