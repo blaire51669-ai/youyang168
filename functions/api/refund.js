@@ -20,6 +20,10 @@ export async function onRequestPost({ request, env }) {
   if (!['paid', 'shipped'].includes(order.status)) {
     return json({ error: '订单状态不支持退款' }, 409);
   }
+  // 订单表只记录一笔退款（refund_no 单字段），已退过/退款处理中的订单不允许重复发起，避免累计超退
+  if (order.refund_status === 'success' || order.refund_status === 'processing') {
+    return json({ error: '该订单已有退款记录，不能重复退款' }, 409);
+  }
   if (!Number.isInteger(amountCents) || amountCents < 1 || amountCents > order.total_cents) {
     return json({ error: '退款金额无效' }, 400);
   }
