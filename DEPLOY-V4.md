@@ -27,7 +27,7 @@
 ## D1
 依次执行：
 ```bash
-wrangler d1 migrations apply youyang168-orders --remote
+wrangler d1 migrations apply DB --remote
 ```
 会应用 0001、0002、0003。
 
@@ -38,7 +38,7 @@ wrangler d1 migrations apply youyang168-orders --remote
 
 ## 后台
 部署后访问：
-`https://www.youyang168.com/admin.html`
+`https://shop.lenazon.cn/admin.html`
 
 后台登录使用 `ADMIN_PASSWORD`。
 

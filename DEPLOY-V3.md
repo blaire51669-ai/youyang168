@@ -9,7 +9,7 @@ npx wrangler d1 create youyang168-orders
 把返回的 database_id 写入 `wrangler.toml` 的 `database_id`，然后：
 
 ```bash
-npx wrangler d1 migrations apply youyang168-orders --remote
+npx wrangler d1 migrations apply DB --remote
 ```
 
 在 Pages → Settings → Bindings 中绑定 D1，变量名必须是 `DB`。
@@ -22,7 +22,7 @@ npx wrangler d1 migrations apply youyang168-orders --remote
 - `WECHAT_MCHID`
 - `WECHAT_PRIVATE_KEY`
 - `WECHAT_SERIAL_NO`
-- `WECHAT_NOTIFY_URL` = `https://www.youyang168.com/api/payment-notify`
+- `WECHAT_NOTIFY_URL` = `https://shop.lenazon.cn/api/payment-notify`
 - `WECHAT_API_V3_KEY`
 - `WECHAT_PLATFORM_CERT`
 - `WECHAT_PLATFORM_CERT_SERIAL`
@@ -33,7 +33,7 @@ Cloudflare Pages 的 Secrets 会以加密方式保存，并通过 `context.env` 
 
 微信支付商户平台中的支付通知地址必须指向：
 
-`https://www.youyang168.com/api/payment-notify`
+`https://shop.lenazon.cn/api/payment-notify`
 
 ## 4. 部署
 

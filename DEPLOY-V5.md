@@ -9,9 +9,9 @@ V6 在 V5 基础上保留支付宝电脑网站支付，并将微信支付回调/
 
 ## D1
 ```bash
-wrangler d1 migrations apply youyang168-orders --remote
+wrangler d1 migrations apply DB --remote
 ```
-会继续应用 0004。
+会应用 migrations/0001_init.sql（建表）。命令里的 `DB` 是 wrangler.toml 里的绑定名，不依赖数据库名称。
 
 ## Secrets
 ### 微信（公钥模式）
@@ -28,8 +28,8 @@ wrangler d1 migrations apply youyang168-orders --remote
 - ALIPAY_APP_ID
 - ALIPAY_PRIVATE_KEY
 - ALIPAY_PUBLIC_KEY
-- ALIPAY_NOTIFY_URL（例如 https://www.youyang168.com/api/alipay-notify）
-- ALIPAY_RETURN_URL（例如 https://www.youyang168.com/order.html）
+- ALIPAY_NOTIFY_URL（例如 https://shop.lenazon.cn/api/alipay-notify）
+- ALIPAY_RETURN_URL（例如 https://shop.lenazon.cn/order.html）
 
 ### 后台
 - ADMIN_PASSWORD

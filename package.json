@@ -1,8 +1,10 @@
 {
   "name": "youyang168-cloudflare-pages",
   "private": true,
-  "version": "5.0.0",
+  "version": "6.0.0",
+  "type": "module",
   "scripts": {
-    "check": "node scripts/check-js.mjs"
+    "check": "node scripts/check-js.mjs",
+    "selftest": "node scripts/selftest-sign.mjs"
   }
 }

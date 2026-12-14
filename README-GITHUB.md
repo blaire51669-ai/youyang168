@@ -29,7 +29,7 @@
 首次初始化：
 
 ```bash
-npx wrangler d1 migrations apply youyang168-orders --remote
+npx wrangler d1 migrations apply DB --remote
 ```
 
 如果使用 Cloudflare Dashboard 管理迁移，也要按 `migrations/` 的编号顺序执行。
