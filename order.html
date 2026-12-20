@@ -44,7 +44,7 @@
     if (o.payment_method === 'wechat' || o.payment_method === 'alipay') {
       return `<div class="pay-box"><p>支付链接已失效或尚未生成。</p><button id="retry-pay" class="btn" data-method="${o.payment_method}">重新获取${o.payment_method === 'wechat' ? '微信' : '支付宝'}支付链接</button></div>${cancelHtml}`;
     }
-    return `<div class="pay-box"><h2>选择支付方式继续付款</h2><div class="actions"><button id="pay-alipay" class="btn" data-method="alipay">支付宝</button></div></div>${cancelHtml}`;
+    return `<div class="pay-box"><h2>选择支付方式继续付款</h2><div class="actions"><button id="pay-wechat" class="btn" data-method="wechat">微信支付</button><button id="pay-alipay" class="btn" data-method="alipay">支付宝</button></div></div>${cancelHtml}`;
   }
 
   async function render() {
