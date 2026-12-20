@@ -214,7 +214,7 @@
         const body = encodeURIComponent(
           `姓名：${name}\n电话：${phone}\n邮箱：${email || '未填写'}\n\n询价内容：\n${message}`
         );
-        const mailto = `mailto:vicent@youyang168.com?subject=${subject}&body=${body}`;
+        const mailto = `mailto:admin@lenazon.cn?subject=${subject}&body=${body}`;
 
         // 显示成功提示
         const success = form.querySelector('.form-success');
